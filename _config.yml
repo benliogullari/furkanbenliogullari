@@ -1,0 +1,4 @@
+# Tells GitHub to publish the _files folder, which holds the PDFs.
+# Keep this file: without it, every PDF link breaks.
+include:
+  - _files
